@@ -8,10 +8,11 @@
 
 # 🏭 Inventory360 — Zius ERP
 
+
 ### A premium, modular Inventory & Warehouse Management ERP frontend  
 built with React 18, Zustand global state, and a custom industrial design system.
 
-[Live Demo](#) · [Report Bug](https://github.com/zius-kumar/Inventory-360-Management-UI/issues)
+[Live Demo](#) · [Report Bug]([https://github.com/zius-kumar/Inventory-360-Management-UI/issues](https://inventory360i.netlify.app/))
 
 </div>
 
