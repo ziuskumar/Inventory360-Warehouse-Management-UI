@@ -12,7 +12,7 @@
 ### A premium, modular Inventory & Warehouse Management ERP frontend  
 built with React 18, Zustand global state, and a custom industrial design system.
 
-[Live Demo](#) · [Report Bug]([https://github.com/zius-kumar/Inventory-360-Management-UI/issues](https://inventory360i.netlify.app/))
+[Live Demo](https://inventory360i.netlify.app/) · [Report Bug]([https://github.com/zius-kumar/Inventory-360-Management-UI/issues]
 
 </div>
 
