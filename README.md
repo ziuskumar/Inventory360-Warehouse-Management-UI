@@ -6,12 +6,12 @@
 <img src="https://img.shields.io/badge/Recharts-Charts-22B5BF?style=for-the-badge" />
 <img src="https://img.shields.io/badge/Currency-INR_₹-green?style=for-the-badge" />
 
-# 🏭 Inventory360 — Zeus ERP
+# 🏭 Inventory360 — Zius ERP
 
 ### A premium, modular Inventory & Warehouse Management ERP frontend  
 built with React 18, Zustand global state, and a custom industrial design system.
 
-[Live Demo](#) · [Report Bug](https://github.com/Geltrax69/Inventory-360-Management-UI/issues)
+[Live Demo](#) · [Report Bug](https://github.com/zius-kumar/Inventory-360-Management-UI/issues)
 
 </div>
 
@@ -155,7 +155,8 @@ adjustInventory: (skuCode, qtyChange, reason) => set((state) => {
 
 ```bash
 # Clone the repository
-git clone https://github.com/Geltrax69/Inventory-360-Management-UI.git
+git clone https://github.com/zius-kumar/Inventory-360-Management-UI.git
+# Navigate to the project directory
 cd Inventory-360-Management-UI
 
 # Install dependencies
@@ -246,7 +247,7 @@ MIT License — free to use and modify.
 
 <div align="center">
 
-**Built by [Lalit Singh](https://github.com/Geltrax69)**  
+**Built by [Zius Kumar](https://github.com/zius-kumar)**  
 *React 18 · Vite · Zustand · Recharts · Lucide · Vanilla CSS*
 
 </div>

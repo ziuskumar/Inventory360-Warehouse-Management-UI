@@ -1,7 +1,7 @@
 // mockData.js — expanded with realistic Indian ERP data
 
 export const initialSkus = [
-  { id: 1,  code: 'SKU-1001', name: 'AirPods Pro Gen 2',      category: 'Electronics',  variants: 3, sellPrice: 24900,  costPrice: 18500, status: 'Active' },
+  { id: 1,  code: 'SKU-1001', name: 'AirPods Pro Gen 2',      category: 'Electronics',  variants: 3, sellPrice: 24900,  costPrice: 18500, status: 'Inactive' },
   { id: 2,  code: 'SKU-1002', name: 'MacBook Air M2 (8GB)',    category: 'Computers',    variants: 4, sellPrice: 114900, costPrice: 88000, status: 'Active' },
   { id: 3,  code: 'SKU-1003', name: 'iPhone 15 Pro (128GB)',   category: 'Electronics',  variants: 5, sellPrice: 134900, costPrice: 98000, status: 'Active' },
   { id: 4,  code: 'SKU-1004', name: 'Magic Mouse 3',           category: 'Accessories',  variants: 2, sellPrice: 6900,   costPrice: 4200,  status: 'Active' },
@@ -15,7 +15,7 @@ export const initialSkus = [
   { id: 12, code: 'SKU-1012', name: 'Magic Keyboard Touch ID', category: 'Accessories',  variants: 2, sellPrice: 11900,  costPrice: 8400,  status: 'Active' },
   { id: 13, code: 'SKU-1013', name: 'Apple Pencil 2nd Gen',    category: 'Accessories',  variants: 1, sellPrice: 11900,  costPrice: 8000,  status: 'Active' },
   { id: 14, code: 'SKU-1014', name: 'Mac mini M2',             category: 'Computers',    variants: 3, sellPrice: 69900,  costPrice: 52000, status: 'Active' },
-  { id: 15, code: 'SKU-1015', name: 'iMac 24" M3',             category: 'Computers',    variants: 4, sellPrice: 159900, costPrice: 122000,status: 'Active' },
+  { id: 15, code: 'SKU-1015', name: 'iMac 24" M3',             category: 'Computers',    variants: 4, sellPrice: 159900, costPrice: 122000,status: 'Inactive' },
   { id: 16, code: 'SKU-1016', name: 'MagSafe Charger 15W',     category: 'Accessories',  variants: 1, sellPrice: 3900,   costPrice: 2200,  status: 'Active' },
   { id: 17, code: 'SKU-1017', name: 'USB-C Hub 7-in-1',        category: 'Accessories',  variants: 1, sellPrice: 4500,   costPrice: 2800,  status: 'Active' },
   { id: 18, code: 'SKU-1018', name: 'Apple Watch Ultra 2',     category: 'Wearables',    variants: 3, sellPrice: 89900,  costPrice: 68000, status: 'Active' },
@@ -47,7 +47,7 @@ export const initialInventory = [
   { id: 16, sku: 'SKU-1016', name: 'MagSafe Charger 15W',    location: 'Warehouse A', bin: 'Zone 2, Bin 66', batch: 'B-2026-16', expiry: 'Dec 2030', qty: 1200, status: 'Sellable' },
   { id: 17, sku: 'SKU-1017', name: 'USB-C Hub 7-in-1',       location: 'Warehouse B', bin: 'Zone 1, Bin 44', batch: 'B-2026-17', expiry: 'Dec 2030', qty: 750,  status: 'Sellable' },
   { id: 18, sku: 'SKU-1018', name: 'Apple Watch Ultra 2',    location: 'Warehouse A', bin: 'Zone 4, Bin 08', batch: 'B-2026-18', expiry: 'Dec 2027', qty: 15,   status: 'Sellable' },
-  { id: 19, sku: 'SKU-1019', name: 'iPad mini 6',            location: 'Warehouse B', bin: 'Zone 2, Bin 31', batch: 'B-2026-19', expiry: 'Dec 2028', qty: 145,  status: 'Sellable' },
+  { id: 19, sku: 'SKU-1019', name: 'iPad mini 6',            location: 'Warehouse B', bin: 'Zone 2, Bin 31', batch: 'B-2026-19', expiry: 'Dec 2028', qty: 145,  status: 'Damaged' },
   { id: 20, sku: 'SKU-1020', name: 'AirTag (4 Pack)',         location: 'Warehouse A', bin: 'Zone 2, Bin 77', batch: 'B-2026-20', expiry: 'Dec 2031', qty: 980,  status: 'Sellable' },
   { id: 21, sku: 'SKU-1021', name: 'Studio Display 27"',     location: 'Warehouse C', bin: 'Zone 6, Bin 11', batch: 'B-2026-21', expiry: 'Dec 2028', qty: 8,    status: 'Sellable' },
   { id: 22, sku: 'SKU-1022', name: 'iPhone SE 3rd Gen',      location: 'Warehouse B', bin: 'Zone 3, Bin 09', batch: 'B-2026-22', expiry: 'Dec 2028', qty: 275,  status: 'Sellable' },

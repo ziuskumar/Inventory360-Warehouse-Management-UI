@@ -6,7 +6,7 @@ import {
 } from '../data/mockData';
 
 const useStore = create((set) => ({
-  // Data State
+
   skus: initialSkus,
   inventory: initialInventory,
   movements: initialMovements,
@@ -34,7 +34,7 @@ const useStore = create((set) => ({
       return item;
     });
 
-    // 2. Record Movement automatically
+    // 2. Record Movement automatically with reason
     const targetSku = state.skus.find(s => s.code === skuCode);
     const newMovement = {
       id: Date.now(),
